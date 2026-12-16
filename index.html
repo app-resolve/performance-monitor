@@ -9,7 +9,7 @@
 <body>
 <nav><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a></nav>
 <h1>Performance Monitor</h1>
-<p class="sub">Live graphs of your Mac's CPU, memory, disks, network and graphics.</p>
+<p class="sub">Live graphs of your Mac's CPU, memory, disks, network, graphics and battery.</p>
 
 <h2>Getting help</h2>
 <p>If something isn't working, or you have an idea, <a href="https://github.com/app-resolve/performance-monitor/issues">open an issue here</a>. Please say which Mac you have and which version of macOS it runs.</p>
@@ -19,7 +19,8 @@
 <p><strong>What's the difference between Simplified and Advanced?</strong><br>Simplified shows one graph, a plain sentence about how your Mac is doing, and the few numbers that matter. Advanced adds every detail, per-core graphs and the apps using the most CPU and memory.</p>
 <p><strong>Why is the temperature the battery's and not the CPU's?</strong><br>Apple doesn't let App Store apps read the CPU's temperature sensors. The battery's sensor is the one real reading available, so that's what is shown. On a Mac without a battery, you'll see macOS's own heat level instead.</p>
 <p><strong>Why does "Everything else" include "macOS system tasks"?</strong><br>macOS only tells App Store apps about apps you've opened yourself. Its own background tasks are counted together.</p>
-<p><strong>Why are the IP addresses covered?</strong><br>So they don't appear in screenshots or over your shoulder. Press Unhide to see one, or turn this off in the System tab.</p>
+<p><strong>Why is the battery graph empty at first?</strong><br>macOS doesn't share its own battery record with App Store apps, so Performance Monitor keeps its own while it's open. After 12 hours the graph is full. You can hide the Energy tab in the System tab.</p>
+<p><strong>Why are the IP addresses covered?</strong><br>So they don't appear in screenshots or over your shoulder. Move the pointer over one to see it, click to copy it, or turn this off in the System tab.</p>
 <p><strong>Does it slow my Mac down?</strong><br>It's built to stay light. If you want it lighter still, turn on Lite mode in the System tab.</p>
 </body>
 </html>
